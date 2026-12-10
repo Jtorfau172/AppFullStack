@@ -1,7 +1,7 @@
 {
   "name": "appfullstack",
   "version": "1.0.0",
-  "description": "",
+  "description": "App full stack de gestión de un concesionario (React + Express + MongoDB + Docker)",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -10,8 +10,14 @@
     "type": "git",
     "url": "git+https://github.com/Jtorfau172/AppFullStack.git"
   },
-  "keywords": [],
-  "author": "Anibal <a88anibal@gmail.com>",
+  "keywords": [
+    "react",
+    "express",
+    "mongodb",
+    "docker",
+    "fullstack"
+  ],
+  "author": "Equipo AppFullStack - 2º DAM",
   "license": "MIT",
   "type": "commonjs",
   "bugs": {

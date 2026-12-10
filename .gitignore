@@ -9,3 +9,6 @@ data/
 # Vite / React
 dist/
 
+
+# Variables de entorno (nunca subir credenciales)
+.env

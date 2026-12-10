@@ -4,7 +4,7 @@ services:
   # Servicio de Base de Datos
   db:
     image: mongo:latest
-    container_name: contenedor_mongo_videojuegos
+    container_name: concesionario-db
     restart: always
     ports:
       - "27017:27017" # Permite conectar Compass desde fuera
@@ -15,12 +15,12 @@ services:
     volumes:
       - mongo_data:/data/db # Persistencia de datos
     networks:
-      - red-videojuegos
+      - red-concesionario
 
   # Servicio de la API
   api:
     build: ./backend # Construye usando el Dockerfile de la carpeta backend
-    container_name: contenedor_api_videojuegos
+    container_name: concesionario-api
     restart: always
     ports:
       - "3000:3000" # Acceso desde http://localhost:3000
@@ -30,10 +30,10 @@ services:
     depends_on:
       - db # Espera a que la base de datos inicie
     networks:
-      - red-videojuegos
+      - red-concesionario
 
 networks:
-  red-videojuegos:
+  red-concesionario:
     driver: bridge
 
 volumes:
