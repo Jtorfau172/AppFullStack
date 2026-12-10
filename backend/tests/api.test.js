@@ -1,7 +1,8 @@
 // Configurar entorno de test
 process.env.NODE_ENV = 'test';
 // Conectar a localhost en vez de "db" (hostname de Docker) para tests locales
-process.env.MONGO_URI = 'mongodb://root:admin1234@localhost:27017/?authSource=admin';
+require('dotenv').config({ path: require('path').resolve(__dirname, '../../.env') });
+process.env.MONGO_URI = process.env.MONGO_URI_TEST;
 
 const request = require('supertest');
 const mongoose = require('mongoose');
